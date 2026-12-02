@@ -224,4 +224,4 @@ __marimo__/
 
 # Project
 .env
-data/raw/
+data/
