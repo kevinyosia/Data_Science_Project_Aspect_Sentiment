@@ -5,7 +5,7 @@ app:
 
 scraper:
   batch_size: 200
-  max_reviews: 2000     
+  max_reviews: 15000     
   sleep_seconds: 1.5
   max_retries: 5
 
